@@ -1,0 +1,9 @@
+{
+  "name": "hyperframes-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workspace TypeScript configuration matrix helper for hyperframes",
+  "dependencies": {
+    "motion-config-resolver": "1.4.0"
+  }
+}
